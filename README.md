@@ -1,17 +1,19 @@
- <div align="center">
+<div align="center">
+  <img src="assets/pipit.png" width="112" alt="Pipit logo">
 
-<img src="assets/pipit.png" alt="Pipit" width="112">
+  # Pipit
 
-# Pipit
+  **The web, without the weight.**
 
-**The web, without the weight.**
+  A lightweight, open-source browser for Windows.
 
-A lightweight, privacy-conscious browser for Windows.
+  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/pipit)
+  [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
+  [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
+  [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
+  [![Open Source](https://img.shields.io/badge/open%20source-yes-brightgreen?style=flat-square)](LICENSE)
 
-[![Platform](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](#)
-[![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](#)
-[![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](#)
-
+  [Repository](https://github.com/sishlol/pipit) · [Issues](https://github.com/sishlol/pipit/issues)
 </div>
 
 ---
@@ -63,7 +65,7 @@ A carefully designed interface, a unified command bar, and practical browsing to
 | `Ctrl + P` | Print page |
 | `Ctrl + S` | Save page |
 
-*Shortcuts should be verified against the actual implementation before release.*
+*Verify shortcuts against the actual implementation before release.*
 
 ## Technology
 
@@ -90,7 +92,7 @@ Pipit is developed with a focus on modularity, maintainability, and a lightweigh
 ### Build
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sishlol/pipit.git
 cd pipit
 cargo build --release
 ```
@@ -127,7 +129,9 @@ Pipit is built around three ideas:
 
 ## Licence
 
-Pipit's licence will be announced before public release.
+Pipit is licensed under the **GNU General Public License v3.0**.
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -136,5 +140,7 @@ Pipit's licence will be announced before public release.
 **Pipit**
 
 *The web, without the weight.*
+
+[GitHub](https://github.com/sishlol/pipit)
 
 </div>
