@@ -1,134 +1,140 @@
+ <div align="center">
+
+<img src="assets/pipit.png" alt="Pipit" width="112">
+
 # Pipit
 
-**Small browser. Big web.**
+**The web, without the weight.**
 
-Pipit is an open-source desktop browser focused on simplicity, speed, and a clean browsing experience. Built with Rust, Pipit aims to bring together a lightweight architecture, thoughtful design, and useful everyday browsing features.
+A lightweight, privacy-conscious browser for Windows.
 
-No unnecessary clutter. No overwhelming interface. Just a browser that gets out of your way.
+[![Platform](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](#)
+[![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](#)
+[![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](#)
+
+</div>
 
 ---
 
 ## Overview
 
-Pipit is being developed with a simple philosophy: a browser should feel fast, stay out of your way, and give you control over your browsing experience.
+Pipit is an independent Windows browser built around simplicity, performance, and thoughtful design.
 
-The project combines a modern desktop interface with system web-rendering technology to deliver a practical browsing experience without reinventing the web engine.
+Powered by Rust and Microsoft Edge WebView2, Pipit aims to provide a modern browsing experience without unnecessary complexity.
 
-### Highlights
-
-- **Lightweight by design** — built with Rust and designed with resource efficiency in mind.
-- **Minimal interface** — a clean browsing experience with a floating sidebar and compact tab layout.
-- **Customizable appearance** — themes, accent colours, wallpapers, and interface preferences.
-- **Tab management** — organize browsing sessions with convenient tab controls.
-- **Pinned shortcuts** — keep frequently visited websites within easy reach.
-- **Privacy-conscious** — a focus on sensible privacy defaults and user control.
-- **Native desktop experience** — designed specifically for Windows.
-
----
+A carefully designed interface, a unified command bar, and practical browsing tools keep the focus where it belongs: on the web.
 
 ## Features
 
-| Feature | Description |
+### Browsing
+
+- **Unified Command Bar** — Navigate, search, switch tabs, and execute browser commands from one place.
+- **Tab Management** — Create, close, and switch between tabs.
+- **Session Restoration** — Pick up where you left off.
+- **Keyboard Navigation** — Access common browser actions through familiar shortcuts.
+
+### Organisation
+
+- **Favourites** — Keep frequently visited websites close at hand.
+- **Library** — A central place for bookmarks, history, and Read Later.
+- **Recent Pages** — Quickly return to recently visited websites.
+- **Read Later** — Save pages to revisit.
+
+### Experience
+
+- **Minimal Interface** — A clean browsing environment that gives websites room to breathe.
+- **Light and Dark Themes** — Choose your preferred appearance or follow the system.
+- **Pipit Identity** — Original branding and a consistent visual language.
+- **Windows Integration** — Native window interactions and desktop-focused behaviour.
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
 |---|---|
-| Tabbed browsing | Manage multiple websites in one window. |
-| Floating sidebar | Access pinned websites, favourites, and recent pages. |
-| Customizable homepage | Personalize shortcuts and homepage appearance. |
-| Themes | Choose between light, dark, and system themes. |
-| Custom wallpapers | Give your new-tab page a personal touch. |
-| Search integration | Search the web or navigate directly to an address. |
-| Keyboard shortcuts | Navigate and manage tabs efficiently. |
-| Session handling | Maintain browsing state across sessions. |
+| `Ctrl + T` | New tab |
+| `Ctrl + W` | Close tab |
+| `Ctrl + Shift + T` | Reopen closed tab |
+| `Ctrl + L` | Focus command bar |
+| `Ctrl + K` | Open command bar |
+| `Ctrl + D` | Add to favourites |
+| `Ctrl + H` | Open history |
+| `Ctrl + R` | Reload |
+| `Ctrl + F` | Find on page |
+| `Ctrl + P` | Print page |
+| `Ctrl + S` | Save page |
 
-*Features and availability may change as development progresses.*
-
----
+*Shortcuts should be verified against the actual implementation before release.*
 
 ## Technology
 
-Pipit uses a Rust-based desktop architecture.
-
-- **Rust** — application core.
-- **Wry** — webview integration.
-- **Tao** — window management and event handling.
-- **WebView2** — web content rendering on Windows.
-- **HTML, CSS and JavaScript** — browser interface.
-
-Pipit uses the system's web-rendering technology rather than maintaining a separate browser engine.
-
----
-
-## Screenshots
-
-Screenshots of the application will be added here as development progresses.
-
----
-
-## Installation
-
-Pipit is currently under active development.
-
-Prebuilt releases and installation instructions will be published through the repository's [Releases](../../releases) page when available.
-
-For now, building from source may require additional setup depending on the current development state.
-
----
+| Component | Technology |
+|---|---|
+| Core | Rust |
+| Window management | Tao |
+| Browser framework | Wry |
+| Rendering engine | Microsoft Edge WebView2 |
+| Interface | HTML, CSS, JavaScript |
+| Platform | Windows 10 / 11 |
 
 ## Development
 
-Contributions, suggestions, and bug reports are welcome.
+Pipit is developed with a focus on modularity, maintainability, and a lightweight browser foundation.
 
-If you encounter a problem or have an idea that could improve Pipit, feel free to open an issue.
+### Requirements
 
-Before submitting a pull request:
+- Windows 10 or Windows 11
+- Rust toolchain
+- Microsoft Edge WebView2 Runtime
+- Git
 
-1. Check existing issues and pull requests.
-2. Keep changes focused and maintainable.
-3. Test your changes before submitting.
-4. Include a clear explanation of what changed.
+### Build
 
----
+```bash
+git clone YOUR_REPOSITORY_URL
+cd pipit
+cargo build --release
+```
 
-## Project Status
+Run the development version:
 
-Pipit is an actively developed project.
-
-Features, design, and internal architecture are still evolving. Expect changes, incomplete functionality, and occasional bugs while development continues.
-
-This project is not yet intended to be considered a stable daily-driver browser.
-
----
+```bash
+cargo run
+```
 
 ## Roadmap
 
-The project is being developed incrementally, with a focus on:
+- [x] Rust and WebView2 foundation
+- [ ] Redesigned browser interface
+- [ ] Command Bar
+- [ ] New Tab experience
+- [ ] Sidebar and tab management
+- [ ] Library and Favourites
+- [ ] Read Later
+- [ ] Redesigned Settings
+- [ ] Session restoration and data migration
+- [ ] Windows integration and polish
+- [ ] Initial public release
 
-- Reliable everyday browsing.
-- Better tab and session management.
-- Homepage and interface customization.
-- Privacy and security improvements.
-- Performance optimization.
-- Improved stability and Windows compatibility.
+## Design Philosophy
 
----
-
-## Philosophy
-
-A browser doesn't need to be complicated to be capable.
+A browser should make the web feel simpler, not more complicated.
 
 Pipit is built around three ideas:
 
-**Small.** Keep the experience lightweight and efficient.
+- **Simplicity** — Every element should have a purpose.
+- **Performance** — Keep the browser practical and responsive.
+- **Thoughtfulness** — Small interactions make a meaningful difference.
 
-**Simple.** Make everyday browsing feel natural.
+## Licence
 
-**Yours.** Give users meaningful control over how their browser looks and works.
-
----
-
-## License
-
-See the [LICENSE](LICENSE) file for licensing information.
+Pipit's licence will be announced before public release.
 
 ---
 
-**Pipit — Small browser. Big web.**
+<div align="center">
+
+**Pipit**
+
+*The web, without the weight.*
+
+</div>
