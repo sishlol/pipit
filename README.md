@@ -11,7 +11,6 @@
   [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
   [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
   [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
-  [![Open Source](https://img.shields.io/badge/open%20source-yes-brightgreen?style=flat-square)](LICENSE)
 
   [Repository](https://github.com/sishlol/pipit) · [Issues](https://github.com/sishlol/pipit/issues)
 </div>
