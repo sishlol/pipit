@@ -105,7 +105,7 @@ cargo run
 ## Roadmap
 
 - [x] Rust and WebView2 foundation
-- [ ] Redesigned browser interface
+- [x] Redesigned browser interface
 - [ ] Command Bar
 - [ ] New Tab experience
 - [ ] Sidebar and tab management
